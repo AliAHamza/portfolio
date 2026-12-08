@@ -76,12 +76,12 @@ window.PORTFOLIO_DATA = {
  "education": [
   {
    "title": "Informatics Engineering",
-   "place": "Syrian Virtual University",
+   "place": "Syrian Virtual University, Programming Advices",
    "period": "In progress"
   },
   {
    "title": "Management courses",
-   "place": "",
+   "place": "Management Dose",
    "period": ""
   }
  ],
