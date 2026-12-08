@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
- "name": "Ali Hamza",
+ "name": "Ali Ahmad Hamza",
  "title": "Full Stack Web Developer",
  "bio": "I build web and desktop applications. I have also taken management courses, and I keep working on developing my skills.",
  "location": "Damascus, Syria",
