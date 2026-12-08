@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://api.github.com">
+<title>Ali Hamza — Full Stack Web Developer</title>
+<meta name="description" content="Portfolio of Ali Hamza, Full Stack Web Developer in Damascus.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#home" id="brand"></a>
+    <nav id="nav"></nav>
+    <input id="search" type="search" placeholder="Search…" aria-label="Search projects and skills" autocomplete="off">
+    <button class="icon" id="themeBtn" aria-label="Toggle dark or light mode">◐</button>
+    <button class="icon" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div id="draftBar" hidden>You have unpublished changes (only you can see them). <button id="openAdmin">Open settings</button> <button id="discard">Discard</button></div>
+<main id="app" class="wrap"></main>
+<footer class="wrap" id="foot"></footer>
+<dialog id="modal"></dialog>
+<dialog id="admin"></dialog>
+<div id="toast" role="status"></div>
+<script src="jspdf.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
