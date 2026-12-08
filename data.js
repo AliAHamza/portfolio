@@ -82,7 +82,7 @@ window.PORTFOLIO_DATA = {
   {
    "title": "Management courses",
    "place": "Management Dose",
-   "period": ""
+   "period": "In progress"
   }
  ],
  "languages": [
