@@ -43,7 +43,7 @@ window.PORTFOLIO_DATA = {
    "description": "A web-based management system developed to streamline trainee, camp, specialization, and user management for defense training camps. Key features include secure authentication, full CRUD operations, trainee search and filtering, dashboard statistics, camp occupancy tracking, responsive RTL interface, and Light/Dark mode support.",
    "tech": "ASP.NET Core 8 MVC, C#, Entity Framework Core, SQL Server, BCrypt Authentication, HTML, CSS, JavaScript, Bootstrap, 3-Tier Architecture",
    "team": true,
-   "link": "",
+   "link": "http://syriandefensecamp.tryasp.net/",
    "image": ""
   }
  ],
