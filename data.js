@@ -12,7 +12,7 @@ window.PORTFOLIO_DATA = {
  "telegram": "Ali_Hamza_2002",
  "email": "aliahmadhamzaa@gmail.com",
  "github": "https://github.com/AliAHamza",
- "linkedin": "",
+ "linkedin": "https://www.linkedin.com/in/ali-hamza-66517928a",
  "projects": [
   {
    "title": "Driving & Vehicle License Department (DVLD)",
