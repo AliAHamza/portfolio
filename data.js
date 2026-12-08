@@ -39,6 +39,14 @@ window.PORTFOLIO_DATA = {
    "image": ""
   },
   {
+   "title": "Central Network Monitoring System",
+   "description": "A centralized network monitoring and management system powered by the Zabbix API, designed to collect and display real-time data about network devices, servers, and services through an interactive dashboard.\n\nIt provides real-time performance monitoring, alerts, and infrastructure status tracking, helping detect issues and improve network management efficiency.",
+   "tech": "HTML, CSS, JavaScript, API",
+   "link": "https://aliahamza.github.io/Central-Network-Monitoring-System",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Syrian Defense Camp Management System (SDCMS)",
    "description": "A web-based management system developed to streamline trainee, camp, specialization, and user management for defense training camps. Key features include secure authentication, full CRUD operations, trainee search and filtering, dashboard statistics, camp occupancy tracking, responsive RTL interface, and Light/Dark mode support.",
    "tech": "ASP.NET Core 8 MVC, C#, Entity Framework Core, SQL Server, BCrypt Authentication, HTML, CSS, JavaScript, Bootstrap, 3-Tier Architecture",
