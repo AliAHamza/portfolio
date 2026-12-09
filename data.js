@@ -109,8 +109,8 @@ window.PORTFOLIO_DATA = {
    "items": "C#, C++, Python, HTML, CSS, JavaScript"
   },
   {
-   "group": "Frameworks",
-   "items": ".NET Framework, ASP.NET Core, Entity Framework Core, WinForms, Bootstrap"
+   "group": "Frameworks & technologies",
+   "items": ".NET Framework, .NET Core, ADO.NET, WinForms, Windows Services"
   },
   {
    "group": "Databases",
