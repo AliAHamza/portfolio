@@ -63,6 +63,14 @@ window.PORTFOLIO_DATA = {
    "image": ""
   },
   {
+   "title": "University Affairs Management System",
+   "description": "A desktop application for managing university affairs on top of an Oracle database. It creates and manages 16 related tables (students, professors, departments, faculties, courses, terms, registrations, tests, and marks) with their constraints. Key features include a guided table-and-constraint setup page, full data management for each table with live search, bulk CSV import, a dashboard with statistics and a custom bar chart, and a database view that lists the 2025 final results in descending order. It also enforces business rules with PL/SQL triggers: a test date cannot be in the past, a mark cannot exceed the test's maximum, and a department chair must belong to that department. The interface is RTL Arabic with a collapsible sidebar, a live connection indicator, and settings for the database connection. Long database operations run on background threads so the window stays responsive.",
+   "tech": "Python, Tkinter / ttk, Oracle Database, python-oracledb, SQL, PL/SQL, Triggers, Database, Views, CSV Import",
+   "link": "https://github.com/AliAHamza/University-Management-System",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Recommendation System Web Application",
    "description": "A smart web-based recommendation system designed to analyze user behavior and product ratings to deliver personalized product recommendations. Key features include user activity tracking, product interaction analysis, rating management, recommendation generation using Genetic Algorithms, dashboard analytics, and an interactive shopping experience.",
    "tech": "ASP.NET Core 8 MVC, C#, Entity Framework Core, SQL Server, LINQ, HTML, CSS, JavaScript, Bootstrap, Genetic Algorithms, 3-Tier Architecture",
