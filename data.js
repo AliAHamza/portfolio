@@ -117,8 +117,8 @@ window.PORTFOLIO_DATA = {
    "items": "SQL Server, Oracle Database, T-SQL, PL/SQL"
   },
   {
-   "group": "Tools",
-   "items": "Git, GitHub, Draw.io"
+   "group": "Version control & APIs",
+   "items": "Git, GitHub, RESTful APIs, Secure APIs, JWT, Roles & Polic, Draw.io"
   }
  ],
  "experience": [
