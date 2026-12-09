@@ -82,7 +82,7 @@ window.PORTFOLIO_DATA = {
  "skills": [
   {
    "group": "Languages & Web",
-   "items": "C#, C++, HTML, CSS, JavaScript"
+   "items": "C#, C++, HTML, CSS, JavaScript, API, Secure API"
   },
   {
    "group": "Frameworks",
