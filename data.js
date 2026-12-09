@@ -98,7 +98,7 @@ window.PORTFOLIO_DATA = {
  "skills": [
   {
    "group": "Languages & Web",
-   "items": "C#, C++, HTML, CSS, JavaScript"
+   "items": "C#, C++, Python, HTML, CSS, JavaScript"
   },
   {
    "group": "Frameworks",
@@ -110,7 +110,7 @@ window.PORTFOLIO_DATA = {
   },
   {
    "group": "Tools",
-   "items": "Git, GitHub, Draw.io, API, Secure API"
+   "items": "Git, GitHub, Draw.io"
   }
  ],
  "experience": [
