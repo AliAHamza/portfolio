@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
    "description": "A desktop application designed to manage driving licenses and vehicle registrations efficiently. Key features include applying for local and international licenses, managing applications, renewals, and tests, and efficiently detaining and releasing licenses.",
    "tech": ".NET Framework, C#, WinForms, SQL Server, T-SQL, ADO.NET, 3-Tier Architecture",
    "team": false,
-   "link": "https://github.com/AliAHamza/DVLD.git",
+   "link": "https://github.com/AliAHamza/DVLD",
    "image": ""
   },
   {
