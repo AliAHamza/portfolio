@@ -35,7 +35,7 @@ window.PORTFOLIO_DATA = {
    "description": "A smart web-based recommendation system designed to analyze user behavior and product ratings to deliver personalized product recommendations. Key features include user activity tracking, product interaction analysis, rating management, recommendation generation using Genetic Algorithms, dashboard analytics, and an interactive shopping experience.",
    "tech": "ASP.NET Core 8 MVC, C#, Entity Framework Core, SQL Server, LINQ, HTML, CSS, JavaScript, Bootstrap, Genetic Algorithms, 3-Tier Architecture",
    "team": true,
-   "link": "",
+   "link": "http://intelligencemarket.runasp.net/",
    "image": ""
   },
   {
