@@ -17,8 +17,16 @@ window.PORTFOLIO_DATA = {
   {
    "title": "Mobile Shop Management System",
    "description": "A web-based management system built for a mobile phone shop to streamline phone, accessory, and equipment sales and purchases, balance top-up transfers, inventory, and user management. Key features include secure authentication with role-based access, full CRUD operations, dual-currency pricing (SYP and USD), sales and inventory reports, activity logs, a settings page, a fully responsive interface for desktop and mobile, and Light/Dark mode support.",
-   "tech": "ASP.NET Core 8 Web API, C#, SQL Server, Stored Procedures, JWT Authentication, HTML, CSS, JavaScript, 3-Tier Architecture",
+   "tech": "",
    "link": "https://github.com/AliAHamza/MpbileSHop",
+   "image": "",
+   "team": false
+  },
+  {
+   "title": "Code Generator Pro",
+   "description": "A web-based tool that reads a SQL Server database structure and generates a complete, ready-to-run ASP.NET Core 8 solution in a three-layer architecture: API, business layer, and data access layer with stored procedures. It can also generate a static front-end with full CRUD wired to the generated API. Key features include live database exploration through a local helper or drag-and-drop import of SQL scripts, CSV, and JSON, JWT authentication with refresh tokens and roles, running SQL scripts directly from the app, a React prompt file for AI-assisted front-end design, a bilingual Arabic/English responsive interface, and Light/Dark mode support.",
+   "tech": "ASP.NET Core 8, C#, SQL Server, Stored Procedures, JWT, Node.js, HTML, CSS, JavaScript, 3-Tier Architecture",
+   "link": "https://aliahamza.github.io/Code-Generator-Pro/",
    "image": "",
    "team": false
   },
