@@ -15,6 +15,14 @@ window.PORTFOLIO_DATA = {
  "linkedin": "https://www.linkedin.com/in/ali-hamza-66517928a",
  "projects": [
   {
+   "title": "Mobile Shop Management System",
+   "description": "A web-based management system built for a mobile phone shop to streamline phone, accessory, and equipment sales and purchases, balance top-up transfers, inventory, and user management. Key features include secure authentication with role-based access, full CRUD operations, dual-currency pricing (SYP and USD), sales and inventory reports, activity logs, a settings page, a fully responsive interface for desktop and mobile, and Light/Dark mode support.",
+   "tech": "ASP.NET Core 8 Web API, C#, SQL Server, Stored Procedures, JWT Authentication, HTML, CSS, JavaScript, 3-Tier Architecture",
+   "link": "https://github.com/AliAHamza/MpbileSHop",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Driving & Vehicle License Department (DVLD)",
    "description": "A desktop application designed to manage driving licenses and vehicle registrations efficiently. Key features include applying for local and international licenses, managing applications, renewals, and tests, and efficiently detaining and releasing licenses.",
    "tech": ".NET Framework, C#, WinForms, SQL Server, T-SQL, ADO.NET, 3-Tier Architecture",
