@@ -94,7 +94,7 @@ window.PORTFOLIO_DATA = {
   },
   {
    "group": "Tools",
-   "items": "Git, GitHub"
+   "items": "Git, GitHub, Draw.io"
   }
  ],
  "experience": [
