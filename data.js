@@ -47,6 +47,14 @@ window.PORTFOLIO_DATA = {
    "team": false
   },
   {
+   "title": "The Art of War Insights",
+   "description": "An interactive Arabic study guide that turns a book on strategy into 13 chapter tabs plus an overview and an appendix. Each chapter has a short thesis, explained key points, decision tables, and a practical \"In Practice\" takeaway. Every point is paired with supporting evidence from the Qur'an, the Prophetic Sunnah, or the lives of the Companions, each with its source. Key features include a sticky sidebar that becomes a slide-in drawer on mobile, an animated tab indicator, smooth chapter transitions, a reading-progress bar, a fully responsive RTL interface, and a Light/Dark mode toggle that remembers the user's choice.",
+   "tech": "HTML5, CSS3, JavaScript (Vanilla), Responsive Design, Google Fonts",
+   "link": "https://aliahamza.github.io/The-Art-of-War",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Bank Management System (BMS)",
    "description": "A desktop application simulating real-world banking workflows. Key features include managing customers, branches, multi-type accounts, and loans, alongside tracking employee records, calculating staff commissions, and generating performance insights via an analytical reporting dashboard.",
    "tech": ".NET Framework, C#, WinForms, Oracle Database, SQL, PL/SQL",
