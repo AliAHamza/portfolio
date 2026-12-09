@@ -39,6 +39,14 @@ window.PORTFOLIO_DATA = {
    "image": ""
   },
   {
+   "title": "SVU Lecture Converter",
+   "description": "A free, browser-based tool that converts Syrian Virtual University lecture recordings (.lrec / .irec, Linktivity format) into standard MP4 videos with synchronized picture and audio. Everything runs locally on the student's device, so no file is ever uploaded. Key features include a custom parser for the proprietary recording format, TrueSpeech audio decoding, speech enhancement (noise reduction, equalization, loudness levelling), high-quality 2× screen upscaling, hardware-accelerated video encoding with an automatic fallback on slower phones, background conversion, instant cancel, an RTL Arabic interface, and Light/Dark mode. It is a single offline-capable HTML file, hosted on GitHub Pages.",
+   "tech": " HTML, CSS, JavaScript (Vanilla), WebCodecs API, Canvas API, mp4-muxer, Digital Signal, Processing AAC-LC Encoder, TrueSpeech Decoder, Media Session",
+   "link": "https://aliahamza.github.io/svu-lecture-Converter-mp4/",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Bank Management System (BMS)",
    "description": "A desktop application simulating real-world banking workflows. Key features include managing customers, branches, multi-type accounts, and loans, alongside tracking employee records, calculating staff commissions, and generating performance insights via an analytical reporting dashboard.",
    "tech": ".NET Framework, C#, WinForms, Oracle Database, SQL, PL/SQL",
