@@ -27,7 +27,7 @@ window.PORTFOLIO_DATA = {
    "description": "A desktop application simulating real-world banking workflows. Key features include managing customers, branches, multi-type accounts, and loans, alongside tracking employee records, calculating staff commissions, and generating performance insights via an analytical reporting dashboard.",
    "tech": ".NET Framework, C#, WinForms, Oracle Database, SQL, PL/SQL",
    "team": false,
-   "link": "",
+   "link": "https://github.com/AliAHamza/Bank-Management-System",
    "image": ""
   },
   {
