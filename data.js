@@ -71,6 +71,14 @@ window.PORTFOLIO_DATA = {
    "team": false
   },
   {
+   "title": "Text Encryption & Decryption Tool",
+   "description": "A lightweight web tool for encrypting and decrypting text with a secret key, entirely in the browser. Text is encrypted with AES-256-GCM, and the key is derived from the user's passphrase with PBKDF2 (SHA-256, 600,000 iterations) using a random salt and IV for every operation. Because GCM authenticates the data, decryption fails if the key is wrong or the text was altered. Nothing is sent to a server. Key features include separate encrypt and decrypt tabs, a show/hide toggle for the key, one-click copy, a \"use as input\" button that moves the result back to the input field, clear status messages, and a responsive RTL Arabic interface in a dark green and gold theme.",
+   "tech": "HTML, CSS3, JavaScript, API, AES-256-GCM",
+   "link": "https://aliahamza.github.io/Encryption/",
+   "image": "",
+   "team": false
+  },
+  {
    "title": "Recommendation System Web Application",
    "description": "A smart web-based recommendation system designed to analyze user behavior and product ratings to deliver personalized product recommendations. Key features include user activity tracking, product interaction analysis, rating management, recommendation generation using Genetic Algorithms, dashboard analytics, and an interactive shopping experience.",
    "tech": "ASP.NET Core 8 MVC, C#, Entity Framework Core, SQL Server, LINQ, HTML, CSS, JavaScript, Bootstrap, Genetic Algorithms, 3-Tier Architecture",
