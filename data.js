@@ -73,7 +73,7 @@ window.PORTFOLIO_DATA = {
   {
    "title": "Text Encryption & Decryption Tool",
    "description": "A lightweight web tool for encrypting and decrypting text with a secret key, entirely in the browser. Text is encrypted with AES-256-GCM, and the key is derived from the user's passphrase with PBKDF2 (SHA-256, 600,000 iterations) using a random salt and IV for every operation. Because GCM authenticates the data, decryption fails if the key is wrong or the text was altered. Nothing is sent to a server. Key features include separate encrypt and decrypt tabs, a show/hide toggle for the key, one-click copy, a \"use as input\" button that moves the result back to the input field, clear status messages, and a responsive RTL Arabic interface in a dark green and gold theme.",
-   "tech": "HTML, CSS3, JavaScript, API, AES-256-GCM",
+   "tech": "HTML, CSS, JavaScript, API, AES-256-GCM",
    "link": "https://aliahamza.github.io/Encryption/",
    "image": "",
    "team": false
